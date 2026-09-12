@@ -1,0 +1,32 @@
+export const IMAGES = {
+  heroMain:
+    'https://images.pexels.com/photos/5473299/pexels-photo-5473299.jpeg?auto=compress&cs=tinysrgb&w=1400',
+  heroCode:
+    'https://images.pexels.com/photos/6424583/pexels-photo-6424583.jpeg?auto=compress&cs=tinysrgb&w=1200',
+  galleryLarge:
+    'https://images.pexels.com/photos/159299/graphic-design-studio-tracfone-programming-html-159299.jpeg?auto=compress&cs=tinysrgb&w=1400',
+  galleryCircuit:
+    'https://images.pexels.com/photos/3520697/pexels-photo-3520697.jpeg?auto=compress&cs=tinysrgb&w=900',
+  galleryTeam:
+    'https://images.pexels.com/photos/6804068/pexels-photo-6804068.jpeg?auto=compress&cs=tinysrgb&w=1100',
+  gallerySilhouette:
+    'https://images.pexels.com/photos/1334093/pexels-photo-1334093.jpeg?auto=compress&cs=tinysrgb&w=900',
+  galleryCode:
+    'https://images.pexels.com/photos/9858906/pexels-photo-9858906.jpeg?auto=compress&cs=tinysrgb&w=900',
+  eventZenith:
+    'https://images.pexels.com/photos/1181260/pexels-photo-1181260.jpeg?auto=compress&cs=tinysrgb&w=1100',
+  eventCloudTrek:
+    'https://images.pexels.com/photos/37730211/pexels-photo-37730211.jpeg?auto=compress&cs=tinysrgb&w=1100',
+  eventWorkshop:
+    'https://images.pexels.com/photos/6424590/pexels-photo-6424590.jpeg?auto=compress&cs=tinysrgb&w=1100',
+  aboutPortrait:
+    'https://images.pexels.com/photos/5483158/pexels-photo-5483158.jpeg?auto=compress&cs=tinysrgb&w=900',
+  aboutPortrait2:
+    'https://images.pexels.com/photos/33535657/pexels-photo-33535657.jpeg?auto=compress&cs=tinysrgb&w=900',
+  cloudTrekBg:
+    'https://images.pexels.com/photos/17489150/pexels-photo-17489150.jpeg?auto=compress&cs=tinysrgb&w=1800',
+  circuitGlow:
+    'https://images.pexels.com/photos/8108728/pexels-photo-8108728.jpeg?auto=compress&cs=tinysrgb&w=1400',
+  cyberDark:
+    'https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg?auto=compress&cs=tinysrgb&w=1200',
+};
